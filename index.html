@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Yuanita | RPL SMK N 1 Purbalingga</title>
+    <link rel="stylesheet" href="23g.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <h1 class="logo">Yuanita</h1>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#form">Form</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="beranda">
+        <div class="hero-text">
+            <h2>Halo, Saya <br><span>Yuanita Kusuma Ningtyas</span></h2>
+            <h3>Siswa RPL di SMK N 1 Purbalingga</h3>
+            <p>Saya tertarik dalam dunia pengembangan perangkat lunak seperti web development, game development, dan desktop application.</p>
+            <a href="#kontak" class="btn">Hubungi Saya</a>
+        </div>
+        <div class="hero-image">
+            <img src="c:\Users\Acer\Downloads\fotonita.jpg.jpeg"  width="10px" height="20">
+        </div>
+    </section>
+
+    <section class="section" id="tentang">
+        <h2 class="title">Tentang Saya</h2>
+        <p class="about-text">
+            Saya adalah siswa jurusan Rekayasa Perangkat Lunak (RPL) yang sedang belajar membuat website dan aplikasi.
+            Saya suka mempelajari teknologi baru dan ingin menjadi seorang programmer profesional.
+        </p>
+       
+        
+    </section>
+
+    <section class="section" id="keahlian">
+        <h2 class="title">Keahlian</h2>
+        <div class="card-container">
+            <div class="card">
+                <i class="fab fa-html5 card-icon"></i>
+                <h3>HTML</h3>
+                <p>Membuat struktur website.</p>
+            </div>
+            <div class="card">
+                <i class="fab fa-css3-alt card-icon"></i>
+                <h3>CSS</h3>
+                <p>Mendesain tampilan website.</p>
+            </div>
+            <div class="card">
+                <i class="fab fa-js card-icon"></i>
+                <h3>JavaScript</h3>
+                <p>Membuat website lebih interaktif.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="proyek">
+        <h2 class="title">Proyek</h2>
+        <div class="card-container">
+            <div class="card">
+                <i class="fas fa-laptop-code card-icon"></i>
+                <h3>Website Portfolio</h3>
+                <p>Membuat website portfolio pribadi menggunakan HTML dan CSS.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-cash-register card-icon"></i>
+                <h3>Aplikasi Kasir</h3>
+                <p>Membuat aplikasi kasir sederhana menggunakan bahasa pemrograman.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-gamepad card-icon"></i>
+                <h3>Game Sederhana</h3>
+                <p>Membuat game sederhana untuk latihan logika pemrograman.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="kontak">
+        <h2 class="title">Kontak</h2>
+        <div class="contact-box">
+            <!-- setiap item kontak disertai icon -->
+            <p><i class="fas fa-envelope contact-icon"></i>: yuanitakn@gmail.com</p>
+            <p><i class="fab fa-whatsapp contact-icon"></i>: 0895370253175</p>
+            <p><i class="fab fa-instagram contact-icon"></i>: @_taaxcy</p>
+            <!-- tambahan gambar icon kontak (ilustrasi) -->
+            <div class="contact-image">
+                <img src="https://placehold.co/300x100/6c63ff/white?text=Kontak+Saya" alt="Kontak icon illustration">
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="form">
+        <h2 class="title">Form Data Diri</h2>
+        <div class="form-box">
+            <form id="dataForm">
+                <label>Nama Lengkap:</label>
+                <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+                <label>Alamat:</label>
+                <textarea id="alamat" rows="3" placeholder="Masukkan alamat"></textarea>
+
+                <label>Tempat Lahir:</label>
+                <input type="text" id="tempatLahir" placeholder="Masukkan tempat lahir">
+
+                <label>Tanggal Lahir:</label>
+                <input type="date" id="tanggalLahir">
+
+                <label>Nomor HP:</label>
+                <input type="number" id="noHp" placeholder="Masukkan nomor HP">
+
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Masukkan email">
+
+                <label>Jenis Kelamin:</label>
+                <div class="radio-group">
+                    <input type="radio" name="jk" value="Laki-laki" id="laki"> <label for="laki">Laki-laki</label>
+                    <input type="radio" name="jk" value="Perempuan" id="perempuan"> <label for="perempuan">Perempuan</label>
+                </div>
+
+                <label>Agama:</label>
+                <select id="agama">
+                    <option>Islam</option>
+                    <option>Kristen</option>
+                    <option>Katolik</option>
+                    <option>Hindu</option>
+                    <option>Buddha</option>
+                </select>
+
+                <label>Hobi:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" name="hobi" value="Membaca" id="hobiMembaca"> <label for="hobiMembaca">Membaca</label>
+                    <input type="checkbox" name="hobi" value="Olahraga" id="hobiOlahraga"> <label for="hobiOlahraga">Olahraga</label>
+                    <input type="checkbox" name="hobi" value="Gaming" id="hobiGaming"> <label for="hobiGaming">Gaming</label>
+                </div>
+
+                <button type="submit" class="btn btn-submit">Kirim Data</button>
+                <!-- Tempat notifikasi / alert bisa menggunakan div notifikasi custom -->
+            </form>
+            <!-- Div untuk menampilkan notifikasi dan hasil ulasan -->
+            <div id="notificationArea" class="notification-area"></div>
+            <div id="hasilUlasan"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Yuanita Portfolio | SMK N 1 Purbalingga</p>
+    </footer>
+
+    <script src="javscript.js"></script>
+</body>
+</html>
